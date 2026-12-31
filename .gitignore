@@ -1,0 +1,10 @@
+logs/
+sim/
+netlist/
+reports/
+doc/
+*.log
+*.lib
+*.lef
+*.db
+*.sdf
